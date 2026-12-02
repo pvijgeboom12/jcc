@@ -15,6 +15,7 @@ intro: "De jaarlijkse scholingsdag van de WEAC staat in het teken van
   reconstructieve aangezichtschirurgie: de basisprincipes bij oncologische en
   traumatische defecten, en wat je daarvan meeneemt naar de esthetische
   patiënt."
+metaDescription: "Scholingsdag van de WEAC op 16 januari 2027 in de Mauritskazerne, Ede: van reconstructie naar esthetiek. Bekijk het programma en de tarieven."
 startDate: 2027-01-16
 endDate: 2027-01-16
 time: 08.30–16.15

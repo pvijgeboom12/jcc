@@ -100,8 +100,8 @@ const schema = [
 
 <BaseLayout
   lang={lang}
-  title={`${pageName} — ${lang === 'nl' ? 'info & registratie' : 'info & registration'}`}
-  description={d.intro}
+  title={`${pageName} — ${lang === 'nl' ? 'info & registratie' : 'info & registration'} | JCC`}
+  description={d.metaDescription ?? d.intro}
   alternate={alternateForCongress(d.slug)}
   active="congresses"
   showCta={false}

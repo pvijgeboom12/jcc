@@ -28,6 +28,7 @@ const congresses = defineCollection({
       organisation: z.string(),
       tagline: z.string().optional(),
       intro: z.string(),
+      metaDescription: z.string().optional(),
 
       startDate: z.coerce.date(),
       endDate: z.coerce.date().optional(),

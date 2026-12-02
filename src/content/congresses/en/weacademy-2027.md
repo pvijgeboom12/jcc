@@ -14,6 +14,7 @@ tagline: "Face Forward: from reconstruction to aesthetics"
 intro: "The annual WEAC training day focuses on reconstructive facial surgery:
   the basic principles for oncological and traumatic defects, and what they
   bring to the aesthetic patient."
+metaDescription: "WEAC training day on 16 January 2027 at the Mauritskazerne, Ede: from reconstruction to aesthetics. See the programme and fees."
 startDate: 2027-01-16
 endDate: 2027-01-16
 time: 08.30–16.15
