@@ -11,10 +11,10 @@ heading:
 tile:
   title: WEACADEMY
 tagline: "Face Forward: van reconstructie naar esthetiek"
-intro: "De jaarlijkse scholingsdag van de WEAC staat in het teken van
-  reconstructieve aangezichtschirurgie: de basisprincipes bij oncologische en
-  traumatische defecten, en wat je daarvan meeneemt naar de esthetische
-  patiënt."
+intro: >-
+  De jaarlijkse scholingsdag van de WEAC staat in het teken van reconstructieve
+  aangezichtschirurgie: de basisprincipes bij oncologische en traumatische
+  defecten, en wat je daarvan meeneemt naar de esthetische patiënt.
 startDate: 2027-01-16
 endDate: 2027-01-16
 time: 08.30–16.15
@@ -24,9 +24,10 @@ address: Frisopark 2, Ede
 registrationUrl: https://www.nowonlinetickets.nl/Shop/EventDetails/B6757E9C740D30F8C174320AE05DF78C
 programme:
   heading: Face Forward
-  note: "Namens de WEAC: Frank Bierenbroodspot, Susanne Bolouri, Atilla Gül, Johan
+  note: >-
+    Namens de WEAC: Frank Bierenbroodspot, Susanne Bolouri, Atilla Gül, Johan
     Jansma, Celine van der Kolk-Bender, Lara van de Lande, Hamid Meshkini,
-    Rutger Schepers en Hylke Schouten."
+    Rutger Schepers en Hylke Schouten.
   items:
     - time: "08.30"
       title: Inschrijving en koffie
@@ -40,8 +41,9 @@ programme:
       speaker: Stefaan Bergé, MKA-chirurg
       break: false
     - time: "09.45"
-      title: "Reconstructie door een esthetische bril: van defect naar natuurlijk
-        resultaat"
+      title: >-
+        Reconstructie door een esthetische bril: van defect naar natuurlijk
+        resultaat
       speaker: Susanne Bolouri, MKA-chirurg
       break: false
     - time: "10.15"
@@ -88,8 +90,9 @@ programme:
     - time: "16.15"
       title: Afsluiting en borrel
       break: true
-feesIntro: Je rondt je inschrijving en betaling online af; de bevestiging
-  ontvang je per e-mail.
+feesIntro: >-
+  Je rondt je inschrijving en betaling online af; de bevestiging ontvang je per
+  e-mail.
 fees:
   - category: MKA-chirurg / arts
     price: 325
@@ -99,19 +102,21 @@ fees:
     note: Inclusief lunch, koffie en borrel
 feesFooter: Vragen? Mail <a href="mailto:info@jcc-congress.com">weac@jcc-congress.com</a>.
 accreditation:
-  title: NVMKA-accreditatie
+  title: Accreditatie
   value: 5 punten
-  note: Voor de NVMKA aangevraagd
+  note: Voor NVMKA en NVKNO
 practical:
   - title: Locatie & route
-    text: Mauritskazerne, Frisopark 2, 6711 WZ Ede. Op 2 minuten lopen van station
+    text: >-
+      Mauritskazerne, Frisopark 2, 6711 WZ Ede. Op 2 minuten lopen van station
       Ede-Wageningen.
   - title: Accreditatie
     text: 5 accreditatiepunten NVMKA.
   - title: Taal
     text: De voertaal is Nederlands.
   - title: Voor wie
-    text: MKA-chirurgen, dermatologen, KNO-artsen, plastisch chirurgen en andere
+    text: >-
+      MKA-chirurgen, dermatologen, KNO-artsen, plastisch chirurgen en andere
       geïnteresseerden.
 practicalImage: /src/assets/images/15bf5mauritskazerne-in-ede-hier-staat-voedsel-centraal-1-1.jpg
 practicalImageAlt: De Mauritskazerne in Ede, een historisch bakstenen gebouw aan een groot plein
