@@ -11,9 +11,10 @@ heading:
 tile:
   title: WEACADEMY
 tagline: "Face Forward: from reconstruction to aesthetics"
-intro: "The annual WEAC training day focuses on reconstructive facial surgery:
-  the basic principles for oncological and traumatic defects, and what they
-  bring to the aesthetic patient."
+intro: >-
+  The annual WEAC training day focuses on reconstructive facial surgery: the
+  basic principles for oncological and traumatic defects, and what they bring to
+  the aesthetic patient.
 startDate: 2027-01-16
 endDate: 2027-01-16
 time: 08.30–16.15
@@ -23,9 +24,10 @@ address: Frisopark 2, Ede
 registrationUrl: https://www.nowonlinetickets.nl/Shop/EventDetails/B6757E9C740D30F8C174320AE05DF78C
 programme:
   heading: Face Forward
-  note: "On behalf of the WEAC: Frank Bierenbroodspot, Susanne Bolouri, Atilla
-    Gül, Johan Jansma, Celine van der Kolk-Bender, Lara van de Lande, Hamid
-    Meshkini, Rutger Schepers and Hylke Schouten."
+  note: >-
+    On behalf of the WEAC: Frank Bierenbroodspot, Susanne Bolouri, Atilla Gül,
+    Johan Jansma, Celine van der Kolk-Bender, Lara van de Lande, Hamid Meshkini,
+    Rutger Schepers and Hylke Schouten.
   items:
     - time: "08.30"
       title: Registration and coffee
@@ -86,8 +88,9 @@ programme:
     - time: "16.15"
       title: Closing and drinks
       break: true
-feesIntro: You complete registration and payment online; you will receive
-  confirmation by email.
+feesIntro: >-
+  You complete registration and payment online; you will receive confirmation by
+  email.
 fees:
   - category: OMF surgeon / physician
     price: 325
@@ -95,22 +98,25 @@ fees:
   - category: Resident (AIOS)
     price: 175
     note: Including lunch, coffee and drinks
-feesFooter: Group registration or an invoice in your institution's name? Email
-  <a href="mailto:info@jcc-congress.com">weac@jcc-congress.com</a>.
+feesFooter: >-
+  Group registration or an invoice in your institution's name? Email <a
+  href="mailto:info@jcc-congress.com">weac@jcc-congress.com</a>.
 accreditation:
-  title: NVMKA accreditation
+  title: Accreditation
   value: 5 points
-  note: Applied for with the NVMKA
+  note: Accredited by NVMKA and NVKNO
 practical:
   - title: Venue & route
-    text: Mauritskazerne, Frisopark 2, 6711 WZ Ede, the Netherlands. A 2-minute walk
+    text: >-
+      Mauritskazerne, Frisopark 2, 6711 WZ Ede, the Netherlands. A 2-minute walk
       from Ede-Wageningen station.
   - title: Accreditation
     text: 5 NVMKA accreditation points.
   - title: Language
     text: Sessions are in Dutch.
   - title: Who it is for
-    text: OMF surgeons, dermatologists, ENT surgeons, plastic surgeons and others
+    text: >-
+      OMF surgeons, dermatologists, ENT surgeons, plastic surgeons and others
       interested.
 practicalImage: /src/assets/images/15bf5mauritskazerne-in-ede-hier-staat-voedsel-centraal-1-1.jpg
 practicalImageAlt: The Mauritskazerne in Ede, a historic brick building on a large square
